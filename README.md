@@ -1,29 +1,27 @@
-# Awesome C# [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome C#
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Web Frameworks & API Engines](#web-frameworks-api-engines)
+- [Data Access & ORMs](#data-access-orms)
+- [Serialization & Code Generation](#serialization-code-generation)
+- [UI & Cross-Platform Application Frameworks](#ui-cross-platform-application-frameworks)
+  - [Desktop & Mobile Frameworks](#desktop-mobile-frameworks)
+  - [Web Assembly & Web UI](#web-assembly-web-ui)
+- [Roslyn Analyzers & Developer Tooling](#roslyn-analyzers-developer-tooling)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for C#, .NET runtimes, ASP.NET Core web frameworks, ORMs, dependency injection, async patterns, Roslyn analyzers, and cross-platform desktop UI engines.
 
 C# is a modern, object-oriented, type-safe programming language running on the cross-platform .NET runtime. Featuring language-integrated queries (LINQ), async/await concurrency primitives, pattern matching, record types, and source generators, C# powers cloud microservices, enterprise web backends, cross-platform desktop apps, mobile applications, and game development engines. This list is intended for .NET developers, backend engineers, cloud software architects, and C# application leads.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Web Frameworks & API Engines](#web-frameworks--api-engines)
-- [Data Access & ORMs](#data-access--orms)
-- [Serialization & Code Generation](#serialization--code-generation)
-- [UI & Cross-Platform Application Frameworks](#ui--cross-platform-application-frameworks)
-  - [Desktop & Mobile Frameworks](#desktop--mobile-frameworks)
-  - [Web Assembly & Web UI](#web-assembly--web-ui)
-- [Roslyn Analyzers & Developer Tooling](#roslyn-analyzers--developer-tooling)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Web Frameworks & API Engines
 
@@ -92,4 +90,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
